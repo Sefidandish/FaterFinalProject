@@ -1,0 +1,50 @@
+[
+    {
+        "selection_id": 1,
+        "Lesson_id": 12,
+        "student_id": "94101115",
+        "professors_id": 12345678,
+        "status": "Accepted",
+        "date": "2025/02/14"
+    },
+    {
+        "selection_id": 1,
+        "Lesson_id": 13,
+        "student_id": "94101116",
+        "professors_id": 12345678,
+        "status": "Accepted",
+        "date": "2025/01/14"
+    },
+    {
+        "selection_id": 3,
+        "Lesson_id": 13,
+        "student_id": "94101117",
+        "professors_id": 12345678,
+        "status": "Accepted",
+        "date": "2025/08/14"
+    },
+    {
+        "selection_id": 4,
+        "Lesson_id": 14,
+        "student_id": "94101117",
+        "professors_id": 12345678,
+        "status": "Accepted",
+        "date": "2025/01/15"
+    },
+    {
+        "selection_id": 5,
+        "Lesson_id": 14,
+        "student_id": 94101116,
+        "professors_id": 12345678,
+        "status": "pending",
+        "date": "2025/01/22"
+    },
+    {
+        "selection_id": 6,
+        "Lesson_id": 12,
+        "student_id": "94101118",
+        "professors_id": 12345678,
+        "status": "Accepted",
+        "date": "2025/04/29"
+    }
+]

@@ -1,0 +1,29 @@
+[
+    {
+        "professors_id": 12345678,
+        "first_name": "Morteza",
+        "last_name": "Mohajjel",
+        "password": "$2b$12$NtCtWRKMHBUaD.tpcnnD4.gfh3DWDkZaW9H/MJTJq2Hdghm9jF0fi",
+        "specialty": "computer",
+        "Capacity": 5,
+        "judge_capacity": 10
+    },
+    {
+        "professors_id": 12345679,
+        "first_name": "Mahboube",
+        "last_name": "Shamsi",
+        "password": "$2b$12$TwqeR0deUKRKgDq4Ew8CV.Aa3e/T9.r3uPv/geFnhhAJ1V7m9lmKO",
+        "specialty": "computer",
+        "Capacity": 5,
+        "judge_capacity": 10
+    },
+    {
+        "professors_id": 12345680,
+        "first_name": "Reza",
+        "last_name": "Rasuli",
+        "password": "$2b$12$aJ28HAFi63ItBljGq9xun.JC2qNlJ2KzjH/H1r5fjFoY3oN7UgFmi",
+        "specialty": "computer",
+        "Capacity": 5,
+        "judge_capacity": 10
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "title": "mkzmckld",
+        "abstract": "klcmkld",
+        "keywords": "dsknkd",
+        "student_id": "94101115",
+        "professor_id": "12345678",
+        "pdf_path": "theses_PDF\\thesis_94101115.pdf",
+        "cover_image_path": "first_page_image\\image_94101115.jpg",
+        "result": 20,
+        "status": "Accepted",
+        "date": "2025/08/15",
+        "Judges": "Mahboube Shamsi, dyanat",
+        "judge_date": "2025/09/12"
+    },
+    {
+        "id": 2,
+        "title": "test API",
+        "abstract": "test API",
+        "keywords": "Test, API",
+        "student_id": "94101117",
+        "professor_id": 12345678,
+        "pdf_path": "theses_PDF\\thesis_94101117.pdf",
+        "cover_image_path": "first_page_image\\image_94101117.jpg",
+        "Judges": "Reza Rasuli, Dianat",
+        "result": 11,
+        "status": "Accepted",
+        "judge_date": "2025/08/22",
+        "date": "2025/08/22"
+    },
+    {
+        "id": 3,
+        "title": "postmantest",
+        "abstract": "postman test abstract",
+        "keywords": "postman,test,keyword",
+        "student_id": "94101116",
+        "professor_id": 12345678,
+        "pdf_path": "theses_PDF\\thesis_94101116.pdf",
+        "cover_image_path": "first_page_image\\image_94101116.jpg",
+        "Judges": "",
+        "result": "",
+        "status": "pending",
+        "judge_date": "",
+        "date": "2025/08/22"
+    },
+    {
+        "id": 4,
+        "title": "test",
+        "abstract": "testtesttest",
+        "keywords": "test",
+        "student_id": "94101118",
+        "professor_id": 12345678,
+        "pdf_path": "theses_PDF\\thesis_94101118.pdf",
+        "cover_image_path": "first_page_image\\image_94101118.jpg",
+        "Judges": "Mahboube Shamsi, Dr.Dyanat",
+        "result": 20,
+        "status": "Accepted",
+        "judge_date": "2025/08/28",
+        "date": "2025/08/29"
+    }
+]

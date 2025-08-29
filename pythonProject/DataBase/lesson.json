@@ -1,0 +1,35 @@
+[
+  {
+    "Lesson_id": 12,
+    "title": "programming",
+    "professors_id": 12345678,
+    "year": 1404,
+    "semester": 1,
+    "capacity": 20,
+    "sources": "book1",
+    "sessions": 20,
+    "unit": 3
+  },
+  {
+    "Lesson_id": 13,
+    "title": "AI",
+    "professors_id": 12345678,
+    "year": 1404,
+    "semester": 1,
+    "capacity": 20,
+    "sources": "book1",
+    "sessions": 20,
+    "unit": 3
+  },
+  {
+    "Lesson_id": 14,
+    "title": "Network",
+    "professors_id": 12345678,
+    "year": 1404,
+    "semester": 2,
+    "capacity": 20,
+    "sources": "book2",
+    "sessions": 20,
+    "unit": 3
+  }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "student_id": 94101115,
+        "first_name": "Narges",
+        "last_name": "Najafi",
+        "password": "$2b$12$LOobYWvc9dJwMBho6jegaeTu6THzGYBKDTY0RH9aavoVNu/ekwz2S",
+        "field": "computer",
+        "Accepted_request": "True",
+        "Accepted_theses_request": "True"
+    },
+    {
+        "student_id": 94101116,
+        "first_name": "Njme",
+        "last_name": "Najafi",
+        "password": "$2b$12$gal8TEn3749iucIyjUs4U.tC//y/0o9711jucKXXCNmBG1YAX5tFS",
+        "field": "Nursing",
+        "Accepted_request": "",
+        "Accepted_theses_request": ""
+    },
+    {
+        "student_id": 94101117,
+        "first_name": "Ali",
+        "last_name": "Alavi",
+        "password": "$2b$12$TwqeR0deUKRKgDq4Ew8CV.Aa3e/T9.r3uPv/geFnhhAJ1V7m9lmKO",
+        "field": "CivilEngineer",
+        "Accepted_request": "False",
+        "Accepted_theses_request": "True"
+    },
+    {
+        "student_id": 94101118,
+        "first_name": "Zahra",
+        "last_name": "Rezayi",
+        "password": "$2b$12$Y9xjOGwVsRK8bJQKr4DqnukFs3zqKn/KekdWRRAM7018NQoCBBEPu",
+        "field": "Computer",
+        "Accepted_request": "True",
+        "Accepted_theses_request": "True"
+    }
+]
